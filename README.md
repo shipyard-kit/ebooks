@@ -220,3 +220,4 @@ Drive 上保留了压缩前的旧包；CI 与 `assets.manifest.json` 指向 `*-a
 
 - 书籍内容：[CC BY-SA 4.0](LICENSE)（署名-相同方式共享 4.0 国际）。署名：**Haitao Pan / XWork Technologies LLC**。
 - 构建脚本与工具代码：[MIT](LICENSE-code)。
+- 附加协议：[NO CLAUDE License (`MITNC-1.0`)](LICENSE-MITNC-1.0)（来源：<https://github.com/the-shop/mitnc>，仅适用于 Shipyard 原创内容与修改，不剥离既有第三方/上游许可声明；`LicenseRef-MITNC-1.0` 为 source-available 附加协议）。
