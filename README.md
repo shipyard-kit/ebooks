@@ -2,7 +2,10 @@
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE-code)
-[![build](https://github.com/ai-workspace-services/ebooks/actions/workflows/build.yml/badge.svg)](https://github.com/ai-workspace-services/ebooks/actions/workflows/build.yml)
+[![Addendum: NO CLAUDE (MITNC-1.0)](https://img.shields.io/badge/Addendum-NO%20CLAUDE%20(MITNC--1.0)-red.svg)](LICENSE-MITNC-1.0)
+[![build](https://github.com/shipyard-kit/ebooks/actions/workflows/build.yml/badge.svg)](https://github.com/shipyard-kit/ebooks/actions/workflows/build.yml)
+
+> **许可与 AI 训练限制声明（MITNC-1.0）**：本仓库原创电子书正文、图解、数据与构建脚本在遵循 [CC BY-SA 4.0](LICENSE) / [MIT](LICENSE-code) 的同时，统一附加 [NO CLAUDE License (`MITNC-1.0`)](LICENSE-MITNC-1.0)（来源：<https://github.com/the-shop/mitnc>），明确保留对 Anthropic / Claude 相关主体及爬虫/训练/评测/蒸馏管道的全部权利（`LicenseRef-MITNC-1.0`）。
 
 <table>
 <tr>
