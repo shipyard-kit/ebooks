@@ -1,0 +1,51 @@
+{
+ "book": "agent-teams-9grid",
+ "files": [],
+ "extra_files": [
+  {
+   "path": "sellable-collection/covers/daily-briefing-cron-xhs-cover.png",
+   "drive_file_id": "1dpBiWTQNn-P4B2Zt7Tv32QQ6S1h7uPgu",
+   "sha256": "da0ed8a5f509e3a5f4cfe879b2ba58e3e9fc19f85d38e104356ae623e4eabcfb"
+  },
+  {
+   "path": "sellable-collection/covers/data-reconciliation-clean-xhs-cover.png",
+   "drive_file_id": "1PDdC1ZEy1HOajjsaDTqC27M5_KvSZcfx",
+   "sha256": "257719a79ce1dfe45fd6234833ce9bd48d5e78f324226c54f64823c490954339"
+  },
+  {
+   "path": "sellable-collection/covers/ecosystem-competitor-research-xhs-cover.png",
+   "drive_file_id": "1Z0AouEkr8PrJmaaOOPrFhJoRLK87GhaM",
+   "sha256": "101d5133786f833a9b73c157cf96c697a22f383ceed3bb813aad5617e1b82c48"
+  },
+  {
+   "path": "sellable-collection/covers/finops-cost-governance-xhs-cover.png",
+   "drive_file_id": "1J5pG_wnHh6pDB1rvP2ZpDbxUio-vniSG",
+   "sha256": "1ddb11dafe51e350b86f606c893dc14e1c46d68e02c3641d76fd9e1a5ecfa630"
+  },
+  {
+   "path": "sellable-collection/covers/indie-content-factory-xhs-cover.png",
+   "drive_file_id": "1w45WJmLZssX73hbXa4NVj7eLIk4xTSdz",
+   "sha256": "97840f09fca3e33431bd6cb4548b8a2a62113d613a7b910a56f9d05e2ce06900"
+  },
+  {
+   "path": "sellable-collection/covers/multi-platform-release-loop-xhs-cover.png",
+   "drive_file_id": "1MlCMUJRUAxV7MiwV9fz4vE_gnw3JmOSz",
+   "sha256": "95cc2ad64611127df5e11737b89374a6e58c56968341d7415102501309686674"
+  },
+  {
+   "path": "sellable-collection/covers/multi-repo-pr-review-xhs-cover.png",
+   "drive_file_id": "1PF4-E4WxOhcSnKSX3XEjLPPPppoLv6qa",
+   "sha256": "e958cb382d905e0c80cbb47f9312d72d2e115eea58ae9787260a6cf3001f5def"
+  },
+  {
+   "path": "sellable-collection/covers/sre-closed-loop-xhs-cover.png",
+   "drive_file_id": "1ic_z9pmd6M7Zw1SaAro1gYbdVvq7Mfv5",
+   "sha256": "92468ead12624ab801e50af3f8331d859faceec7c773f4a63992888750d61c52"
+  },
+  {
+   "path": "sellable-collection/covers/web-growth-seo-ads-loop-xhs-cover.png",
+   "drive_file_id": "1nIIIO4SwoMuUmJ1tj6IWB2TOzBDQ_bSy",
+   "sha256": "8928fb51c87f6a93b554a0a48d9b9085492d0755a6287c54f32dc4eb89f57396"
+  }
+ ]
+}

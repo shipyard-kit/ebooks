@@ -169,6 +169,11 @@
 | `XW-EB-08` | 人民币 ⇄ 海外卡 · 三条路线攻略 | `v1.3` | `v1.2` | `make cny-overseas-card-routes` | — | [docs](https://xworktech.com/docs) |
 | `XW-EB-09` | 独立开发观察者计划：AI × 可观测 SaaS 首季 | `v0.1-r5` | `v0.1-r5` | `make indie-observer` | Drive | [docs](https://xworktech.com/docs) |
 | — | 图解经典设计模式 · 遇到 AI 时代 | `v0.1` | `v0.1` | `make design-patterns-ai` | 构建时内联 SVG | [docs](https://xworktech.com/docs) |
+| — | 云中立 SaaS 平台架构与演进 · 图文解决方案 | `v2026.12.25` | `v2026.12.25` | `make cloud-neutral-saas` | Drive + 构建时渲染 | [docs](https://xworktech.com/docs) |
+| — | Google 2026 年 70 条实用 AI 技巧与配套图文方案 | `v2026.12.25` | `v2026.12.25` | `make google-2026-70-tips` | Drive | [docs](https://xworktech.com/docs) |
+| — | 别再折腾 AI 工作台 · 9 宫格 AI 流水线合集 | `v2026.12.25` | `v2026.12.25` | `make agent-teams-9grid` | Drive | [docs](https://xworktech.com/docs) |
+| — | 图解 AI Agent 原理系列 | `v0.1.4` | `v0.1.4` | `make illustrated-ai-agent-principles` | —（纯 Typst） | [docs](https://xworktech.com/docs) |
+| — | DevOps 解决方案系列（IaC + GitOps） | `v1.1` | `v1.1` | `make devops-solutions` | 构建时内联 SVG / Typst | [docs](https://xworktech.com/docs) |
 
 † Drive 上最新入库 PDF 仍为 `v0.2.6`；`main` 源码已是 `v0.2.7`（PR #13），PDF 待另行入库。当 PDF 最新与 main 源码不一致时**并列标注**，不以源码版本静默覆盖 PDF 最新。
 
@@ -217,7 +222,8 @@ Drive 上保留了压缩前的旧包；CI 与 `assets.manifest.json` 指向 `*-a
 
 | Secret | 用途 | 缺失时 |
 |---|---|---|
-| `GDRIVE_SA_JSON` | 能读取上述 Drive 素材的服务账号 JSON | 需要图片的书（platform-engineering, it-history, data-infra, ai-native, indie-observer）打 warning 并跳过，其余照常构建 |
+| `GDRIVE_SA_JSON` | 读取 Drive 原始素材、并在 `main` / `tag` / `workflow_dispatch` 归档输出制品的服务账号 JSON | 需要 Drive 素材的书打 warning 并跳过，Drive 归档步骤静默跳过 |
+| `GDRIVE_OUTPUT_FOLDER_ID`（Repository Variable） | 输出制品归档目标 Drive 根目录 ID（自动按 `<slug>/` 分目录上传 PDF 与 ZIP，PR 阶段不触发） | 跳过 Drive 输出归档，仍正常上传 GitHub Workflow Artifact |
 
 ## 许可
 

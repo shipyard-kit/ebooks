@@ -1,0 +1,63 @@
+{
+ "book": "google-2026-70-tips",
+ "files": [],
+ "extra_files": [
+  {
+   "path": "panoramas/2026年度-ChatGPT-AI实用技巧全景图.png",
+   "drive_file_id": "1KbVUfheapLRHf2-LixGUbw8P43DOiye-",
+   "sha256": "9384d7da7538c2ca9dc9e3e01db3685d9219e4bfe4aa5302e45e4d21cb42f212",
+   "drive_path": "Google2026-70条技巧与GPT-DeepSeek对照-20261225/构建脚本/panoramas/2026年度-ChatGPT-AI实用技巧全景图.png"
+  },
+  {
+   "path": "panoramas/2026年度-DSH-AI实用技巧全景图.png",
+   "drive_file_id": "1B7wZFt45wrTRMsql1gle_MdX6A03Zp_R",
+   "sha256": "e2d9980218319fd3ac80b4559d9b95fca96d41796eb0b14775be92e9c9c9b891",
+   "drive_path": "Google2026-70条技巧与GPT-DeepSeek对照-20261225/构建脚本/panoramas/2026年度-DSH-AI实用技巧全景图.png"
+  },
+  {
+   "path": "solution-pdfs/google/02-办公协作.png",
+   "drive_file_id": "1AjtMLQh1kt-5HrETqvGgVTPvL_FrfS2q",
+   "sha256": "9e3995d6986b298aeb21aa08f7e373fd6911d32ce8b39bb8a0b473eb65566215"
+  },
+  {
+   "path": "solution-pdfs/google/03-助手代办.png",
+   "drive_file_id": "1CdkOQ-5QdWUVU94sZammv2L9tr3WgT_X",
+   "sha256": "0f53692c0c537295e761a5c47ad29758b125ea8fd83529575f01e207e11c09f1"
+  },
+  {
+   "path": "solution-pdfs/google/04-学习研究.png",
+   "drive_file_id": "1Dh96JnuECrMW0U-WTeUXnLTrh_NwWi9I",
+   "sha256": "fb737b0af95531c19711c0a421b8de9531dde73dbbf7432ade772a63b4e61433"
+  },
+  {
+   "path": "solution-pdfs/google/05-开发模型.png",
+   "drive_file_id": "1LYcx1ap-oHsM_4VUmJy8J1-uIKGk4qdb",
+   "sha256": "10d1b46be9bd4161f2b56eb32f9fc65c1711ec9882c896831dd9dc3896fbc15f"
+  },
+  {
+   "path": "solution-pdfs/google/06-生活消费.png",
+   "drive_file_id": "1T2VkDX5feqSULWGx-q9t5mw22JsVOFcJ",
+   "sha256": "af7897315f4f0165277d428887103cf96c36d722fd8927b0b012cf06ad56eb1b"
+  },
+  {
+   "path": "solution-pdfs/google/07-旅行出行.png",
+   "drive_file_id": "1YdI_lC-DttqqvReypInHAy4aYbnlF095",
+   "sha256": "715ac9b3a428195636517638efcab6e2ef887a60e96b13551a24a06e4591df5d"
+  },
+  {
+   "path": "solution-pdfs/google/08-影像创作.png",
+   "drive_file_id": "1UrZEne083LE00hhJKhO4Hqsv_olfnENf",
+   "sha256": "ac4c8617e6103f9bc378ada484fe671f5aa83dcc4f8458561a75df6eeb629275"
+  },
+  {
+   "path": "solution-pdfs/google/09-安全守护.png",
+   "drive_file_id": "15biTmlnUlfVJRC0UreoD_zigxDDCxuuA",
+   "sha256": "0506887667205a3111efd70c5dae903d377170db6aa925dc6ea1aac71e10f285"
+  },
+  {
+   "path": "solution-pdfs/google/panorama.png",
+   "drive_file_id": "1iF8OlqWiintxcSq0pKlOEIx-kFFMZKl5",
+   "sha256": "e9dfe600f71532f05a1ffcb97d9e866d692432acea33f6f04713477bbb6ae47b"
+  }
+ ]
+}

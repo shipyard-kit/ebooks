@@ -40,10 +40,12 @@ jobs:
       - name: System deps
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-color-emoji poppler-utils ghostscript qpdf zip
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-color-emoji poppler-utils ghostscript qpdf zip xz-utils graphviz libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b
+          curl -fsSL https://github.com/typst/typst/releases/latest/download/typst-x86_64-unknown-linux-musl.tar.xz             | sudo tar -xJ --strip-components=1 -C /usr/local/bin --wildcards '*/typst'
+          typst --version
           google-chrome --version
       - name: Python deps
-        run: pip install -q pymupdf pypdf markdown pyyaml pillow numpy fonttools google-auth requests
+        run: pip install -q pymupdf pypdf markdown pyyaml pillow numpy fonttools weasyprint google-auth requests
       - name: Build ${{ matrix.book }}
         id: b
         env:
@@ -63,6 +65,17 @@ jobs:
           path: ${{ steps.z.outputs.zip }}
           compression-level: 0
           if-no-files-found: error
+      - name: Archive artifacts to Google Drive
+        if: >-
+          steps.b.outputs.outcome == 'built' &&
+          (github.event_name == 'workflow_dispatch' ||
+           (github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref_type == 'tag')))
+        env:
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+          GDRIVE_OUTPUT_FOLDER_ID: ${{ vars.GDRIVE_OUTPUT_FOLDER_ID }}
+          GDRIVE_OUTPUT_FOLDERS_JSON: ${{ vars.GDRIVE_OUTPUT_FOLDERS_JSON }}
+        run: |
+          python3 tools/upload_artifacts.py "${{ matrix.book }}" books/"${{ matrix.book }}"/dist/*.pdf "${{ steps.z.outputs.zip }}"
 
   release:
     if: github.ref_type == 'tag'
