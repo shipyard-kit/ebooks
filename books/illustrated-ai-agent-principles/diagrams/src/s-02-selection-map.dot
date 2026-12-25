@@ -1,0 +1,25 @@
+digraph G {
+
+graph [bgcolor="white", fontname="Noto Sans CJK SC", fontsize=16, pad=0.35, nodesep=0.42, ranksep=0.55];
+node [shape=box, style="rounded,filled", fillcolor="#F5F7FA", color="#9AA5B1", fontname="Noto Sans CJK SC", fontsize=16, margin="0.22,0.12", penwidth=1.4];
+edge [color="#52606D", fontname="Noto Sans CJK SC", fontsize=14, penwidth=1.4, arrowsize=0.8];
+
+
+rankdir=TB;
+  need [label="先问这一步缺的是哪一层", fillcolor="#FFFBEA", color="#C99A06"];
+
+{ rank=same;
+  proto [label="只要协议与工具契约\n→ MCP SDK / Toolset 示例", fillcolor="#F5F7FA", color="#9AA5B1"];
+
+  kern [label="要会话和工具循环\n→ 开源 Agent 内核", fillcolor="#EEF8F0", color="#3E8E5A"];
+
+}
+{ rank=same;
+  orch [label="要步进、中断、验证或回退\n→ 图编排或 Workflow 实现", fillcolor="#EAF2FF", color="#4C7BD9"];
+
+  cap [label="只要某一路能力\n→ 桌面 / 浏览器 / 记忆 / HITL / Teams 对照", fillcolor="#F3F0FF", color="#6B5CA5"];
+
+}
+need -> proto; need -> kern; need -> orch; need -> cap;
+
+}

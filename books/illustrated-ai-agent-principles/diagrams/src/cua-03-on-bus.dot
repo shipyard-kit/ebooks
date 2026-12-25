@@ -1,0 +1,18 @@
+digraph G {
+
+graph [bgcolor="white", fontname="Noto Sans CJK SC", fontsize=16, pad=0.35, nodesep=0.42, ranksep=0.55];
+node [shape=box, style="rounded,filled", fillcolor="#F5F7FA", color="#9AA5B1", fontname="Noto Sans CJK SC", fontsize=16, margin="0.22,0.12", penwidth=1.4];
+edge [color="#52606D", fontname="Noto Sans CJK SC", fontsize=14, penwidth=1.4, arrowsize=0.8];
+
+
+    rankdir=LR;
+    harness [label="Agent Harness\n/ Workflow", fillcolor="#F3F0FF", color="#6B5CA5"];
+    bus [label="插件总线\n登记·调用·权限·取消·回传", fillcolor="#EAF2FF", color="#4C7BD9"];
+    driver [label="Cua Driver\nComputer-Use 挂载的一种驱动", fillcolor="#EEF8F0", color="#3E8E5A"];
+    mcp [label="MCP / CLI / SDK", fillcolor="#F5F7FA", color="#9AA5B1"];
+    os [label="OS 无障碍 + 输入\n+ 窗口截图", fillcolor="#F5F7FA", color="#9AA5B1"];
+    harness -> bus -> driver;
+    mcp -> driver;
+    driver -> os;
+    
+}

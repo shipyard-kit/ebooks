@@ -1,0 +1,28 @@
+digraph G {
+
+graph [bgcolor="white", fontname="Noto Sans CJK SC", fontsize=16, pad=0.35, nodesep=0.42, ranksep=0.55];
+node [shape=box, style="rounded,filled", fillcolor="#F5F7FA", color="#9AA5B1", fontname="Noto Sans CJK SC", fontsize=16, margin="0.22,0.12", penwidth=1.4];
+edge [color="#52606D", fontname="Noto Sans CJK SC", fontsize=14, penwidth=1.4, arrowsize=0.8];
+
+
+    rankdir=LR;
+    subgraph cluster_batch {
+      label="减少大模型往返";
+      color="#4C7BD9";
+      rs [label="run_steps\n多步+等待+断言", fillcolor="#EAF2FF", color="#4C7BD9"];
+      rj [label="run_script\n本地 JS 循环/条件", fillcolor="#EAF2FF", color="#4C7BD9"];
+    }
+    subgraph cluster_unify {
+      label="统一接入";
+      color="#3E8E5A";
+      native [label="原生窗口", fillcolor="#EEF8F0", color="#3E8E5A"];
+      br [label="browser_*\n(CDP)", fillcolor="#EEF8F0", color="#3E8E5A"];
+    }
+    subgraph cluster_tcc {
+      label="macOS TCC";
+      color="#C99A06";
+      a [label="辅助功能\nAccessibility", fillcolor="#FFFBEA", color="#C99A06"];
+      s [label="屏幕录制\nScreen Recording", fillcolor="#FFFBEA", color="#C99A06"];
+    }
+    
+}
