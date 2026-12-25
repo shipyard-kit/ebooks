@@ -1,0 +1,18 @@
+digraph G {
+
+graph [bgcolor="white", fontname="Noto Sans CJK SC", fontsize=16, pad=0.35, nodesep=0.42, ranksep=0.55];
+node [shape=box, style="rounded,filled", fillcolor="#F5F7FA", color="#9AA5B1", fontname="Noto Sans CJK SC", fontsize=16, margin="0.22,0.12", penwidth=1.4];
+edge [color="#52606D", fontname="Noto Sans CJK SC", fontsize=14, penwidth=1.4, arrowsize=0.8];
+
+
+    rankdir=LR;
+    window [label="目标窗口\n(可在后台)", fillcolor="#EAF2FF", color="#4C7BD9"];
+    tree [label="无障碍树\nAX / UIA / AT-SPI\nelement_token", fillcolor="#F5F7FA", color="#9AA5B1"];
+    shot [label="窗口级截图\n按 window_id\n即使在后台", fillcolor="#F5F7FA", color="#9AA5B1"];
+    rev [label="增量 Diff\n+ ui_tree_revision\n防陈旧", fillcolor="#EEF8F0", color="#3E8E5A"];
+    window -> tree;
+    window -> shot;
+    tree -> rev;
+    shot -> rev;
+    
+}

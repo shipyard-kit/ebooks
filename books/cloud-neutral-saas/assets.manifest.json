@@ -1,0 +1,30 @@
+{
+ "book": "cloud-neutral-saas",
+ "files": [],
+ "extra_files": [
+  {
+   "path": "build/assets/logo.png",
+   "drive_file_id": "1IHYnH6dhASp4pPNgeK-uIlMCEOSA4Qcn",
+   "sha256": "37b2afddd001ef50fb5eccc150ff9b60ea62e1a174976981022dee13f7ba76df",
+   "drive_path": "电子书 / 解决方案系列/云中立SaaS平台架构与演进-图文解决方案-20261225/配图/cover-logo.png"
+  },
+  {
+   "path": "figures/target-architecture-layered.png",
+   "drive_file_id": "1bEA-CYSRo-gom6SiiiYSFXZyPDeXtvWR",
+   "sha256": "dcf2ea5a2e03795d7c37324e0fa19d7e6805d15a37c029cc41c71f850f575622",
+   "drive_path": "电子书 / 解决方案系列/云中立SaaS平台架构与演进-图文解决方案-20261225/配图/target-architecture-layered.png"
+  },
+  {
+   "path": "figures/shipyard-overview.png",
+   "drive_file_id": "1SucmMLmmh6jLXiVm4Pm3Vo46O4hp5bKE",
+   "sha256": "a9aa79463d1e210e8122ef5c6e7bc33f190940086f3777223c7b5b8fa4d4287f",
+   "drive_path": "电子书 / 解决方案系列/云中立SaaS平台架构与演进-图文解决方案-20261225/配图/shipyard-overview.png"
+  },
+  {
+   "path": "figures/shipyard-logo-svg.png",
+   "drive_file_id": "1QwhaHLyDVxMAIqw-PtQdSAwTdrxnFhwy",
+   "sha256": "407954257b92764948e1565981989a5e4e5aa8b5d5a399c560f0f98c510661d5",
+   "drive_path": "电子书 / 解决方案系列/云中立SaaS平台架构与演进-图文解决方案-20261225/配图/shipyard-logo-svg.png"
+  }
+ ]
+}

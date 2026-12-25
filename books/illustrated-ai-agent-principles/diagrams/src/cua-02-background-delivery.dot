@@ -1,0 +1,27 @@
+digraph G {
+
+graph [bgcolor="white", fontname="Noto Sans CJK SC", fontsize=16, pad=0.35, nodesep=0.42, ranksep=0.55];
+node [shape=box, style="rounded,filled", fillcolor="#F5F7FA", color="#9AA5B1", fontname="Noto Sans CJK SC", fontsize=16, margin="0.22,0.12", penwidth=1.4];
+edge [color="#52606D", fontname="Noto Sans CJK SC", fontsize=14, penwidth=1.4, arrowsize=0.8];
+
+
+    rankdir=TB;
+    subgraph cluster_old {
+      label="传统 RPA 常见路径";
+      color="#9AA5B1";
+      o1 [label="抢占前台窗口", fillcolor="#FFFBEA", color="#C99A06"];
+      o2 [label="移动物理鼠标 / 全局键鼠", fillcolor="#FFFBEA", color="#C99A06"];
+      o1 -> o2;
+    }
+    subgraph cluster_new {
+      label="cua-driver 默认 background";
+      color="#4C7BD9";
+      n1 [label="不抢前台焦点", fillcolor="#EAF2FF", color="#4C7BD9"];
+      n2 [label="语义级注入\nAXPress / AXSetAttribute 等", fillcolor="#EAF2FF", color="#4C7BD9"];
+      n3 [label="可选虚拟显示器隔离", fillcolor="#EEF8F0", color="#3E8E5A"];
+      n4 [label="按需回退 foreground", fillcolor="#F5F7FA", color="#9AA5B1"];
+      n1 -> n2 -> n3;
+      n2 -> n4 [style=dashed, label="Electron 等"];
+    }
+    
+}

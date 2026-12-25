@@ -1,0 +1,39 @@
+digraph G {
+
+graph [bgcolor="white", fontname="Noto Sans CJK SC", fontsize=16, pad=0.35, nodesep=0.42, ranksep=0.55];
+node [shape=box, style="rounded,filled", fillcolor="#F5F7FA", color="#9AA5B1", fontname="Noto Sans CJK SC", fontsize=16, margin="0.22,0.12", penwidth=1.4];
+edge [color="#52606D", fontname="Noto Sans CJK SC", fontsize=14, penwidth=1.4, arrowsize=0.8];
+
+
+rankdir=TB;
+  wf [label="Harness Workflow 编排", fillcolor="#FFFBEA", color="#C99A06"];
+
+  bus [label="插件总线契约：登记 · 调用 · 权限 · 取消 · 回传", fillcolor="#EAF2FF", color="#4C7BD9"];
+
+{ rank=same;
+  p1 [label="协议 / 工具层\nMCP · Skills · Toolset", fillcolor="#F5F7FA", color="#9AA5B1"];
+
+  p2 [label="运行时 / 内核\n会话 · 模型 · 工具循环", fillcolor="#EEF8F0", color="#3E8E5A"];
+
+  p3 [label="编排实现\n步进 · 状态图 · 工作流", fillcolor="#FFFBEA", color="#C99A06"];
+
+}
+{ rank=same;
+  c1 [label="桌面 / 浏览器", fillcolor="#F3F0FF", color="#6B5CA5"];
+
+  c2 [label="API", fillcolor="#EEF8F0", color="#3E8E5A"];
+
+  c3 [label="记忆与状态", fillcolor="#EAF2FF", color="#4C7BD9"];
+
+}
+{ rank=same;
+  c4 [label="权限与 HITL", fillcolor="#F5F7FA", color="#9AA5B1"];
+
+  c5 [label="多 Agent / Teams", fillcolor="#F3F0FF", color="#6B5CA5"];
+
+}
+wf -> bus;
+p1 -> bus; p2 -> bus; p3 -> bus;
+bus -> c1; bus -> c2; bus -> c3; bus -> c4; bus -> c5;
+
+}
