@@ -7,7 +7,7 @@
 
 > **许可与 AI 训练限制声明（MITNC-1.0）**：本仓库原创电子书正文、图解、数据与构建脚本在遵循 [CC BY-SA 4.0](LICENSE) / [MIT](LICENSE-code) 的同时，统一附加 [NO CLAUDE License (`MITNC-1.0`)](LICENSE-MITNC-1.0)（来源：<https://github.com/the-shop/mitnc>），明确保留对 Anthropic / Claude 相关主体及爬虫/训练/评测/蒸馏管道的全部权利（`LicenseRef-MITNC-1.0`）。
 
-本仓库收录 **XWorkTech（XWork Technologies LLC）** 围绕三个核心产品（**XWorkmate** AI 协同工作台 · **XConnect** 跨平台 AI 加速 · **XConnect Zero** 零信任内网互联）与一套开源解决方案（**Open Platform** 自主部署与多云治理）沉淀的 **15 本开源电子书与工程手册**，在线阅读见 [xworktech.com/ebooks](https://xworktech.com/ebooks)，最新全量离线包见 [Release v2026.12.27](https://github.com/shipyard-kit/ebooks/releases/tag/v2026.12.27)。
+本仓库收录 **XWorkTech（XWork Technologies LLC）** 围绕三个核心产品（**XWorkmate** AI 协同工作台 · **XConnect** 跨平台 AI 加速 · **XConnect Zero** 零信任内网互联）与一套开源解决方案（**Open Platform** 自主部署与多云治理）沉淀的 **14 本开源电子书与工程手册**，在线阅读见 [xworktech.com/ebooks](https://xworktech.com/ebooks)，最新全量离线包见 [Release v2026.12.27](https://github.com/shipyard-kit/ebooks/releases/tag/v2026.12.27)。
 
 <table>
 <tr>
@@ -57,7 +57,6 @@
 | `XW-EB-12` | DevOps 解决方案系列（IaC + GitOps 合集） | `v1.1` | [Release zip](https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/devops-solutions-v1.1.zip) |
 | `XW-EB-13` | 图解 AI Agent 原理系列 | `v0.1.4` | [Release zip](https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/illustrated-ai-agent-principles-v0.1.4.zip) |
 | `XW-EB-14` | 别再折腾 AI 工作台 · 9 宫格 AI 流水线合集 | `v2026.12.25` | [Release zip](https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/agent-teams-9grid-v2026.12.25.zip) |
-| `XW-EB-15` | Google 2026 年 70 条实用 AI 技巧与配套图文方案 | `v2026.12.25` | [Release zip](https://github.com/shipyard-kit/ebooks/releases/download/v2026.12.27/google-2026-70-tips-v2026.12.25.zip) |
 
 ## 书目介绍
 
@@ -176,7 +175,6 @@
 | `XW-EB-09` | 独立开发观察者计划：AI × 可观测 SaaS 首季 | `v0.1-r5` | `v0.1-r5` | `make indie-observer` | Drive | [docs](https://xworktech.com/ebooks) |
 | `XW-EB-10` | 图解经典设计模式 · 遇到 AI 时代 | `v0.1` | `v0.1` | `make design-patterns-ai` | 构建时内联 SVG | [docs](https://xworktech.com/ebooks) |
 | `XW-EB-11` | 云中立 SaaS 平台架构与演进 · 图文解决方案 | `v2026.12.25` | `v2026.12.25` | `make cloud-neutral-saas` | Drive + 构建时渲染 | [docs](https://xworktech.com/ebooks) |
-| `XW-EB-15` | Google 2026 年 70 条实用 AI 技巧与配套图文方案 | `v2026.12.25` | `v2026.12.25` | `make google-2026-70-tips` | Drive | [docs](https://xworktech.com/ebooks) |
 | `XW-EB-14` | 别再折腾 AI 工作台 · 9 宫格 AI 流水线合集 | `v2026.12.25` | `v2026.12.25` | `make agent-teams-9grid` | Drive | [docs](https://xworktech.com/ebooks) |
 | `XW-EB-13` | 图解 AI Agent 原理系列 | `v0.1.4` | `v0.1.4` | `make illustrated-ai-agent-principles` | —（纯 Typst） | [docs](https://xworktech.com/ebooks) |
 | `XW-EB-12` | DevOps 解决方案系列（IaC + GitOps） | `v1.1` | `v1.1` | `make devops-solutions` | 构建时内联 SVG / Typst | [docs](https://xworktech.com/ebooks) |
